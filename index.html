@@ -39,6 +39,7 @@
 
 </head>
 <body>
+<a class="lcz-skip" href="#main" data-e="skip">Skip to main content</a>
 <x-dc>
 <helmet>
 <script src="landing-assets/image-slot.js"></script>
@@ -80,6 +81,8 @@
       </nav>
     </div>
   </header>
+
+  <main id="main" tabindex="-1">
 
   <section id="top" style="padding:clamp(56px,8vw,112px) clamp(16px,4vw,24px) clamp(40px,5vw,72px)">
     <div style="max-width:1100px;margin:0 auto;display:grid;gap:clamp(40px,5vw,64px);justify-items:center;text-align:center">
@@ -132,12 +135,12 @@
           <p data-t="s5_d" style="margin:0;font-size:15px;line-height:1.5;color:#6e6e73">Nothing to install. Open a browser and explore a city during class.</p>
         </div>
       </div>
-    <div class="lcz-tabs-wrap"><div data-e="tabs_eye" style="font-size:13px;font-weight:600;color:#0b6b46">Same analysis, any tool</div><h3 data-e="tabs_title">Download and map the LCZs of Natal</h3><div class="lcz-tabs"><div class="lcz-tabs-head" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="r">R</button><button type="button" role="tab" aria-selected="false" data-tab="py">Python</button><button type="button" role="tab" aria-selected="false" data-tab="qgis">QGIS</button><button type="button" role="tab" aria-selected="false" data-tab="studio">LCZ Studio</button><button type="button" class="lcz-copy" data-e="copy">Copy</button></div><pre class="lcz-panel" data-panel="r"><span class="k">library</span>(LCZ4r)
+    <div class="lcz-tabs-wrap"><div data-e="tabs_eye" style="font-size:13px;font-weight:600;color:#0b6b46">Same analysis, any tool</div><h3 data-e="tabs_title">Download and map the LCZs of Juiz de Fora</h3><div class="lcz-tabs"><div class="lcz-tabs-head" role="tablist"><button type="button" role="tab" aria-selected="true" data-tab="r">R</button><button type="button" role="tab" aria-selected="false" data-tab="py">Python</button><button type="button" role="tab" aria-selected="false" data-tab="qgis">QGIS</button><button type="button" role="tab" aria-selected="false" data-tab="studio">LCZ Studio</button><button type="button" class="lcz-copy" data-e="copy">Copy</button></div><pre class="lcz-panel" data-panel="r"><span class="k">library</span>(LCZ4r)
 
-lcz <span class="c">&lt;-</span> <span class="f">lcz_get_map</span>(city = <span class="s">"Natal"</span>)
+lcz <span class="c">&lt;-</span> <span class="f">lcz_get_map</span>(city = <span class="s">"Juiz de Fora"</span>)
 <span class="f">lcz_plot_map</span>(lcz)</pre><pre class="lcz-panel" data-panel="py" hidden="hidden"><span class="k">from</span> LCZ4py <span class="k">import</span> lcz_get_map, lcz_plot_map
 
-lcz = <span class="f">lcz_get_map</span>(city=<span class="s">"Natal"</span>, isave_map=<span class="k">True</span>)
+lcz = <span class="f">lcz_get_map</span>(city=<span class="s">"Juiz de Fora"</span>, isave_map=<span class="k">True</span>)
 <span class="f">lcz_plot_map</span>(lcz).show()</pre><ol class="lcz-panel" data-panel="qgis" hidden="hidden"><li data-e="q1"></li><li data-e="q2"></li><li data-e="q3"></li><li data-e="q4"></li></ol><ol class="lcz-panel" data-panel="studio" hidden="hidden"><li data-e="s1"></li><li data-e="s2"></li><li data-e="s3"></li></ol></div></div></div>
   </section>
 
@@ -158,10 +161,10 @@ lcz = <span class="f">lcz_get_map</span>(city=<span class="s">"Natal"</span>, is
           </div>
           <p data-t="r_desc" style="margin:0;font-size:17px;line-height:1.55;color:#6e6e73;text-wrap:pretty">The reference implementation. Download and clip LCZ maps, derive 34 urban morphological parameters, build LCZ-stratified time series, quantify urban heat island intensity and produce publication-quality maps, all from the R console.</p>
           <div style="display:flex;flex-wrap:wrap;gap:8px">
-            <span data-t="tag_map" style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Map acquisition</span>
-            <span data-t="tag_morph" style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Morphology</span>
-            <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">UHI</span>
-            <span data-t="tag_interp" style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Interpolation</span>
+            <span data-t="tag_map" style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Map acquisition</span>
+            <span data-t="tag_morph" style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Morphology</span>
+            <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">UHI</span>
+            <span data-t="tag_interp" style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Interpolation</span>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:20px">
             <a href="https://bymaxanjos.github.io/LCZ4r/en/index.html" target="_blank" rel="noopener" data-t="link_docs" style="font-size:16px">Documentation →</a>
@@ -176,7 +179,7 @@ lcz = <span class="f">lcz_get_map</span>(city=<span class="s">"Natal"</span>, is
             <span style="margin-left:6px;font-family:'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:12px;color:rgba(255,255,255,0.5)">lcz4r_demo.R</span>
           </div>
           <pre style="margin:0;padding:24px;font-family:'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:13px;line-height:1.8;color:#f5f5f7;overflow-x:auto"><span style="color:#ff8ab7">library</span>(<span style="color:#d9c97e">LCZ4r</span>)
-lcz <span style="color:#6e6e73">&lt;-</span> <span style="color:#7ecfa0">lcz_get_map</span>(city = <span style="color:#8fc7ff">"Natal"</span>)
+lcz <span style="color:#6e6e73">&lt;-</span> <span style="color:#7ecfa0">lcz_get_map</span>(city = <span style="color:#8fc7ff">"Juiz de Fora"</span>)
 <span style="color:#7ecfa0">lcz_plot_map</span>(lcz)</pre>
         </div>
       </article>
@@ -190,10 +193,10 @@ lcz <span style="color:#6e6e73">&lt;-</span> <span style="color:#7ecfa0">lcz_get
           </div>
           <p data-t="py_desc" style="margin:0;font-size:17px;line-height:1.55;color:#6e6e73;text-wrap:pretty">The Python port, organised exactly like the paper: a general module for raster-wide operations and a local module for station-based analysis. Fifteen Colab tutorials cover it, each one in English and Portuguese.</p>
           <div style="display:flex;flex-wrap:wrap;gap:8px">
-            <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Planetary Computer</span>
-            <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">ERA5 · CHIRPS</span>
-            <span data-t="tag_ml" style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">ML interpolation</span>
-            <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">UTCI · SPI/SPEI</span>
+            <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Planetary Computer</span>
+            <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">ERA5 · CHIRPS</span>
+            <span data-t="tag_ml" style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">ML interpolation</span>
+            <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">UTCI · SPI/SPEI</span>
           </div>
           <div style="display:flex;flex-wrap:wrap;gap:20px">
             <a href="https://github.com/ByMaxAnjos/LCZ4py" target="_blank" rel="noopener" data-t="py_link" style="font-size:16px">GitHub and tutorials →</a>
@@ -234,7 +237,7 @@ map_path = <span style="color:#7ecfa0">lcz_get_map</span>(
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(24px,3vw,48px);align-items:start">
           <div style="display:grid;gap:18px;min-width:0">
             <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
-              <img loading="lazy" decoding="async" src="landing-assets/logos/lcz-studio.svg" alt="" class="tool-logo"><h3 style="margin:0;font-size:clamp(22px,2.6vw,32px);font-weight:600;letter-spacing:-0.02em;line-height:1.15;color:#1d1d1f;color:#f5f5f7">LCZ Studio</h3>
+              <img loading="lazy" decoding="async" src="landing-assets/logos/lcz-studio.svg" alt="" class="tool-logo"><h3 style="margin:0;font-size:clamp(22px,2.6vw,32px);font-weight:600;letter-spacing:-0.02em;line-height:1.15;color:#f5f5f7">LCZ Studio</h3>
               <sc-if value="{{ showStatus }}" hint-placeholder-val="{{ true }}"><span data-t="badge_beta2" style="font-size:12px;font-weight:600;color:#9ee6bf;background:rgba(126,207,160,0.16);border-radius:980px;padding:4px 10px">Beta</span></sc-if>
               <span style="font-size:13px;color:rgba(255,255,255,0.55)">macOS · Windows · Linux</span>
             </div>
@@ -280,23 +283,23 @@ map_path = <span style="color:#7ecfa0">lcz_get_map</span>(
         <div style="display:grid;gap:18px;align-content:start;min-width:0">
           <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
             <img loading="lazy" decoding="async" src="landing-assets/logos/qgis.png" alt="" class="tool-logo wide"><h3 style="margin:0;font-size:clamp(22px,2.6vw,32px);font-weight:600;letter-spacing:-0.02em;line-height:1.15;color:#1d1d1f">LCZ4r-QGIS</h3>
-            <sc-if value="{{ showStatus }}" hint-placeholder-val="{{ true }}"><span data-t="badge_stable2" style="font-size:12px;font-weight:600;letter-spacing:0.02em;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:4px 10px;background:#ffffff">Stable</span></sc-if>
+            <sc-if value="{{ showStatus }}" hint-placeholder-val="{{ true }}"><span data-t="badge_stable2" style="font-size:12px;font-weight:600;letter-spacing:0.02em;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:4px 10px">Stable</span></sc-if>
           </div>
           <div data-t="q_tag" style="font-size:19px;font-weight:600;letter-spacing:-0.015em;color:#1d1d1f">Geospatial analysis, simplified</div>
           <p data-t="q_desc" style="margin:0;font-size:17px;line-height:1.55;color:#6e6e73;text-wrap:pretty">The LCZ4r-QGIS plugin brings the power of LCZ4r directly into your QGIS environment. This multilingual plugin enables interactive analysis and visualisation of Local Climate Zones and urban heat islands, combining the statistical power of R with the mapping capabilities of QGIS.</p>
           <div style="display:grid;gap:10px">
             <div data-t="q_langs_label" style="font-size:13px;font-weight:600;color:#6e6e73">10 plugin languages</div>
             <div style="display:flex;flex-wrap:wrap;gap:6px">
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">English</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Português</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Español</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Deutsch</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Français</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Italiano</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">中文</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">日本語</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">한국어</span>
-              <span style="font-size:13px;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:6px 12px;white-space:nowrap;background:#ffffff">Русский</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">English</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Português</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Español</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Deutsch</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Français</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Italiano</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">中文</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">日本語</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">한국어</span>
+              <span style="font-size:13px;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:6px 12px;white-space:nowrap">Русский</span>
             </div>
           </div>
           <p data-t="q_compat" style="margin:0;font-size:14px;line-height:1.5;color:#6e6e73">Compatible with QGIS 3.x and above. Integrates directly with the LCZ4r R package.</p>
@@ -427,7 +430,7 @@ map_path = <span style="color:#7ecfa0">lcz_get_map</span>(
       </div>
       <div style="background:#f5f5f7;border-radius:24px;padding:clamp(24px,3.5vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:clamp(24px,3vw,48px);align-items:center">
         <div style="display:grid;gap:18px;min-width:0">
-          <span style="justify-self:start;font-size:12px;font-weight:600;letter-spacing:0.02em;color:#1d1d1f;background:#f5f5f7;border-radius:980px;padding:4px 10px;background:#ffffff">Nature Scientific Reports · 2025</span>
+          <span style="justify-self:start;font-size:12px;font-weight:600;letter-spacing:0.02em;color:#1d1d1f;background:#ffffff;border-radius:980px;padding:4px 10px">Nature Scientific Reports · 2025</span>
           <h3 style="margin:0;font-size:clamp(20px,2.2vw,28px);font-weight:600;letter-spacing:-0.018em;line-height:1.25;color:#1d1d1f">LCZ4r package R for local climate zones and urban heat islands</h3>
           <p style="margin:0;font-size:15px;line-height:1.5;color:#6e6e73">Max Anjos, Dayvid Medeiros, Francisco Castelhano, Fred Meier, Tiago Silva, Ezequiel Correia &amp; Antônia Lopez</p>
           <a href="https://www.nature.com/articles/s41598-025-92000-0" target="_blank" rel="noopener" data-t="sci_cta" style="justify-self:start;display:inline-flex;align-items:center;justify-content:center;background:#1d1d1f;color:#ffffff;font-size:15px;font-weight:500;padding:12px 24px;border-radius:980px">Read the paper</a>
@@ -484,6 +487,8 @@ map_path = <span style="color:#7ecfa0">lcz_get_map</span>(
       </sc-if>
     </div>
   </section>
+
+  </main>
 
   <footer style="background:#f5f5f7;border-top:1px solid #d2d2d7;padding:clamp(32px,4vw,56px) clamp(16px,4vw,24px)">
     <div style="max-width:1100px;margin:0 auto;display:grid;gap:32px">

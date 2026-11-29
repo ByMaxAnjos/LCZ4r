@@ -8,7 +8,7 @@
 
   var STR = {
     en: {
-      theme: "Toggle dark mode", menu: "Menu",
+      skip: "Skip to main content", theme: "Toggle dark mode", menu: "Menu",
       demo_hint: "Illustrative LCZ transect of a coastal city · hover or tap a cell",
       st_tools: "implementations", st_classes: "LCZ classes", st_params: "morphological parameters", st_stars: "GitHub stars",
       tabs_eye: "Same analysis, any tool", tabs_title: "Download and map the LCZs of Natal",
@@ -22,7 +22,7 @@
       s3: "Click Run. The map opens in the viewer, ready to style and export."
     },
     pt: {
-      theme: "Alternar modo escuro", menu: "Menu",
+      skip: "Ir para o conteúdo principal", theme: "Alternar modo escuro", menu: "Menu",
       demo_hint: "Transecto ilustrativo de LCZ de uma cidade costeira · passe o mouse ou toque numa célula",
       st_tools: "implementações", st_classes: "classes LCZ", st_params: "parâmetros morfológicos", st_stars: "estrelas no GitHub",
       tabs_eye: "A mesma análise, em qualquer ferramenta", tabs_title: "Baixe e mapeie as LCZ de Natal",
@@ -36,7 +36,7 @@
       s3: "Clique em Executar. O mapa abre no visualizador, pronto para estilizar e exportar."
     },
     es: {
-      theme: "Cambiar modo oscuro", menu: "Menú",
+      skip: "Saltar al contenido principal", theme: "Cambiar modo oscuro", menu: "Menú",
       demo_hint: "Transecto ilustrativo de LCZ de una ciudad costera · pasa el ratón o toca una celda",
       st_tools: "implementaciones", st_classes: "clases LCZ", st_params: "parámetros morfológicos", st_stars: "estrellas en GitHub",
       tabs_eye: "El mismo análisis, en cualquier herramienta", tabs_title: "Descarga y mapea las LCZ de Natal",
@@ -50,7 +50,7 @@
       s3: "Pulsa Ejecutar. El mapa se abre en el visor, listo para estilizar y exportar."
     },
     zh: {
-      theme: "切换深色模式", menu: "菜单",
+      skip: "跳到主要内容", theme: "切换深色模式", menu: "菜单",
       demo_hint: "沿海城市的示意性 LCZ 剖面 · 悬停或点按单元格",
       st_tools: "种实现方式", st_classes: "个 LCZ 类别", st_params: "项形态参数", st_stars: "GitHub 星标",
       tabs_eye: "同一分析，任选工具", tabs_title: "下载并绘制纳塔尔的 LCZ 地图",
