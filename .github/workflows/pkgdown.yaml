@@ -172,6 +172,7 @@ jobs:
         run: |
           # Copy the main landing page (language selector)
           cp index.html deploy/
+          cp -r landing-assets deploy/
           
           # Copy pkgdown assets to all language directories
           mkdir -p deploy/pt/pkgdown deploy/en/pkgdown deploy/es/pkgdown deploy/zh/pkgdown
