@@ -12,13 +12,32 @@ lcz_boundary <- function(city = NULL, roi = NULL, crs = 4326, lang = NULL) {
   }
 
   if (!is.null(city)) {
-    boundary <- try(
-      osmdata::getbb(city, format_out = "sf_polygon", limit = 1),
-      silent = TRUE
-    )
-    if (inherits(boundary, "try-error") || is.null(boundary) ||
+    get_bb <- function() {
+      tryCatch(
+        osmdata::getbb(city, format_out = "sf_polygon", limit = 1),
+        error = function(e) e
+      )
+    }
+    boundary <- get_bb()
+    # ponytail: one retry — Nominatim rate-limits (1 req/s) and times out often
+    if (inherits(boundary, "error")) {
+      Sys.sleep(2)
+      boundary <- get_bb()
+    }
+    # getbb() returns the bbox matrix when OSM has no polygon for the place
+    if (is.matrix(boundary) && all(is.finite(boundary))) {
+      boundary <- sf::st_as_sfc(sf::st_bbox(
+        c(xmin = boundary[1, 1], ymin = boundary[2, 1],
+          xmax = boundary[1, 2], ymax = boundary[2, 2]),
+        crs = 4326
+      ))
+    }
+    if (inherits(boundary, "error") || is.null(boundary) ||
+        !inherits(boundary, c("sf", "sfc")) ||
         (inherits(boundary, "data.frame") && nrow(boundary) == 0L)) {
-      lcz_abort("err_no_boundary", lang = lang, city = city)
+      reason <- if (inherits(boundary, "error")) conditionMessage(boundary) else ""
+      stop(trimws(paste(lcz_tr("err_no_boundary", lang = lang, city = city),
+                        reason, sep = "\n")), call. = FALSE)
     }
     boundary <- sf::st_as_sf(boundary)
   } else {
