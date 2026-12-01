@@ -117,6 +117,29 @@ PY_CODE = ('<span class="k">from</span> LCZ4py <span class="k">import</span> lcz
            '<span class="f">lcz_plot_map</span>(lcz).show()')
 
 
+def apply_copy(tpl):
+    """Text revisions from tools/landing/copy.py (English markup + T dict)."""
+    import html as _html, runpy
+    edits = runpy.run_path(str(ENH / "copy.py"))["EDITS"]
+    for key, langs in edits.items():
+        for lang, text in langs.items():
+            if lang == "en":
+                pat = rf'(data-t="{key}"[^>]*>)[^<]*(<)'
+                rep = lambda m, t=_html.escape(text, quote=False): m.group(1) + t + m.group(2)
+                tpl, n = re.subn(pat, rep, tpl, count=1)
+            else:
+                start = tpl.find(f"\n  {lang}: {{")
+                end = tpl.find("\n  }", start)
+                seg, n = re.subn(rf'(\b{key}: )"(?:[^"\\]|\\.)*"',
+                                 lambda m, t=json.dumps(text, ensure_ascii=False): m.group(1) + t,
+                                 tpl[start:end], count=1)
+                if start >= 0:
+                    tpl = tpl[:start] + seg + tpl[end:]
+            if not n:
+                print(f"warning: copy edit {key}/{lang} found no target (text changed in the design?)")
+    return tpl
+
+
 def patch_template(tpl):
     """Insert the enhancement markup. Each anchor must exist exactly once, so a
     redesigned export fails loudly here instead of silently losing features."""
@@ -153,7 +176,7 @@ def patch_template(tpl):
     sub(r'(</div>\s*</section>\s*<section id="start")', hero + r"\1")
     # "Start here": same task in every tool
     tabs = ('<div class="lcz-tabs-wrap">'
-            '<div data-e="tabs_eye" style="font-size:13px;font-weight:600;color:#0b6b46">Same analysis, any tool</div>'
+            '<div data-e="tabs_eye" style="font-size:13px;font-weight:600;color:#0b6b46">The same task in each tool</div>'
             '<h3 data-e="tabs_title">Download and map the LCZs of Natal</h3>'
             '<div class="lcz-tabs"><div class="lcz-tabs-head" role="tablist">'
             '<button type="button" role="tab" aria-selected="true" data-tab="r">R</button>'
@@ -238,6 +261,7 @@ def main(bundle):
         tpl = tpl.replace(uuid, p)
     tpl = re.sub(r'\s+(integrity|crossorigin)="[^"]*"', "", tpl)
     # lazy-load every image below the fold (header logo is inline SVG)
+    tpl = apply_copy(tpl)
     tpl = patch_template(tpl)
     tpl = re.sub(r"<img (?![^>]*loading=)", '<img loading="lazy" decoding="async" ', tpl)
 

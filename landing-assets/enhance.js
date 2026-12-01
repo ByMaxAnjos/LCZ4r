@@ -8,10 +8,10 @@
 
   var STR = {
     en: {
-      skip: "Skip to main content", theme: "Toggle dark mode", menu: "Menu",
+      theme: "Toggle dark mode", menu: "Menu",
       demo_hint: "Illustrative LCZ transect of a coastal city · hover or tap a cell",
       st_tools: "implementations", st_classes: "LCZ classes", st_params: "morphological parameters", st_stars: "GitHub stars",
-      tabs_eye: "Same analysis, any tool", tabs_title: "Download and map the LCZs of Natal",
+      tabs_eye: "The same task in each tool", tabs_title: "Download and map the LCZs of Natal",
       copy: "Copy", copied: "Copied",
       q1: "Open the Processing Toolbox (Ctrl+Alt+T).",
       q2: "Go to LCZ4r General Functions → Download LCZ map (Global).",
@@ -22,10 +22,10 @@
       s3: "Click Run. The map opens in the viewer, ready to style and export."
     },
     pt: {
-      skip: "Ir para o conteúdo principal", theme: "Alternar modo escuro", menu: "Menu",
+      theme: "Alternar modo escuro", menu: "Menu",
       demo_hint: "Transecto ilustrativo de LCZ de uma cidade costeira · passe o mouse ou toque numa célula",
       st_tools: "implementações", st_classes: "classes LCZ", st_params: "parâmetros morfológicos", st_stars: "estrelas no GitHub",
-      tabs_eye: "A mesma análise, em qualquer ferramenta", tabs_title: "Baixe e mapeie as LCZ de Natal",
+      tabs_eye: "A mesma tarefa em cada ferramenta", tabs_title: "Baixe e mapeie as LCZ de Natal",
       copy: "Copiar", copied: "Copiado",
       q1: "Abra a Caixa de Ferramentas de Processamento (Ctrl+Alt+T).",
       q2: "Vá em LCZ4r General Functions → Download LCZ map (Global).",
@@ -36,10 +36,10 @@
       s3: "Clique em Executar. O mapa abre no visualizador, pronto para estilizar e exportar."
     },
     es: {
-      skip: "Saltar al contenido principal", theme: "Cambiar modo oscuro", menu: "Menú",
+      theme: "Cambiar modo oscuro", menu: "Menú",
       demo_hint: "Transecto ilustrativo de LCZ de una ciudad costera · pasa el ratón o toca una celda",
       st_tools: "implementaciones", st_classes: "clases LCZ", st_params: "parámetros morfológicos", st_stars: "estrellas en GitHub",
-      tabs_eye: "El mismo análisis, en cualquier herramienta", tabs_title: "Descarga y mapea las LCZ de Natal",
+      tabs_eye: "La misma tarea en cada herramienta", tabs_title: "Descarga y mapea las LCZ de Natal",
       copy: "Copiar", copied: "Copiado",
       q1: "Abre la Caja de herramientas de Procesos (Ctrl+Alt+T).",
       q2: "Ve a LCZ4r General Functions → Download LCZ map (Global).",
@@ -50,10 +50,10 @@
       s3: "Pulsa Ejecutar. El mapa se abre en el visor, listo para estilizar y exportar."
     },
     zh: {
-      skip: "跳到主要内容", theme: "切换深色模式", menu: "菜单",
+      theme: "切换深色模式", menu: "菜单",
       demo_hint: "沿海城市的示意性 LCZ 剖面 · 悬停或点按单元格",
       st_tools: "种实现方式", st_classes: "个 LCZ 类别", st_params: "项形态参数", st_stars: "GitHub 星标",
-      tabs_eye: "同一分析，任选工具", tabs_title: "下载并绘制纳塔尔的 LCZ 地图",
+      tabs_eye: "同一任务在各工具中的做法", tabs_title: "下载并绘制纳塔尔的 LCZ 地图",
       copy: "复制", copied: "已复制",
       q1: "打开处理工具箱（Ctrl+Alt+T）。",
       q2: "进入 LCZ4r General Functions → Download LCZ map (Global)。",

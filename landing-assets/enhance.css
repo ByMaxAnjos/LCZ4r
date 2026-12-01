@@ -3,31 +3,6 @@
    so dark mode rewrites those exact strings. If the design palette changes,
    update the rgb() values below. */
 
-/* ---------- skip link ---------- */
-.lcz-skip {
-  position: fixed; top: 8px; left: 8px; z-index: 1000;
-  transform: translateY(-200%);
-  background: #1d1d1f; color: #ffffff;
-  font-size: 14px; font-weight: 600; line-height: 1;
-  padding: 11px 16px; border-radius: 980px; text-decoration: none;
-  transition: transform .15s ease;
-}
-.lcz-skip:focus { transform: none; }
-html.dark .lcz-skip { background: #f5f5f7; color: #1d1d1f; }
-
-/* skip target: clear the sticky header, don't ring the whole page */
-#main { scroll-margin-top: 60px; }
-#main:focus { outline: none; }
-
-/* ---------- keyboard focus ---------- */
-:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline: 2px solid #0b6b46;
-  outline-offset: 2px;
-}
-html.dark :where(a, button, input, select, textarea, summary, [tabindex]):focus-visible {
-  outline-color: #4cc38a;
-}
-
 /* ---------- tool logos ---------- */
 .tool-logo { height: 44px; width: auto; flex: none; }
 .tool-logo.wide { height: 36px; }
