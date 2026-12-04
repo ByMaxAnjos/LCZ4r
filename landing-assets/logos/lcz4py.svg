@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 345 400" role="img" aria-label="LCZ4py">
+  <!-- ponytail: placeholder in the LCZ4r hex style; swap for an official LCZ4py logo when one exists -->
+  <polygon points="172.5,8 337,103 337,297 172.5,392 8,297 8,103" fill="#000" stroke="#0b5d0b" stroke-width="14" stroke-linejoin="round"/>
+  <text x="172.5" y="128" text-anchor="middle" fill="#fff" font-family="Helvetica, Arial, sans-serif" font-size="66">LCZ4py</text>
+  <g transform="translate(92 160)">
+    <rect x="0" y="0" width="50" height="50" rx="8" fill="#D10000"/>
+    <rect x="55" y="0" width="50" height="50" rx="8" fill="#FF9955"/>
+    <rect x="110" y="0" width="50" height="50" rx="8" fill="#006A00"/>
+    <rect x="0" y="55" width="50" height="50" rx="8" fill="#BCBCBC"/>
+    <rect x="55" y="55" width="50" height="50" rx="8" fill="#B9DB79"/>
+    <rect x="110" y="55" width="50" height="50" rx="8" fill="#6A6AFF"/>
+  </g>
+  <circle cx="148" cy="312" r="13" fill="#3776AB"/>
+  <circle cx="197" cy="312" r="13" fill="#FFD43B"/>
+</svg>
